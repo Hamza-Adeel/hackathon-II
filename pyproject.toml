@@ -1,0 +1,19 @@
+[project]
+name = "todo-console-app"
+version = "1.0.0"
+description = "A simple in-memory todo console application with interactive menu"
+readme = "README.md"
+requires-python = ">=3.13"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+todo = "src.cli.todo_cli:main"
+todo-interactive = "main:main"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"

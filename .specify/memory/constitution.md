@@ -1,55 +1,52 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 1.0.0 → 1.1.0
+- Modified principles: Added specific AI/SDK focused principles
+- Added sections: AI Ethics and Security Requirements
+- Templates requiring updates: ✅ Updated / ⚠ pending
+- Follow-up TODOs: None
+-->
+
+# Agentic-AI-SDK Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Agent-First Architecture
+Every feature starts as a standalone, reusable agent component; Agents must be self-contained, independently testable, and well-documented; Clear purpose required - no organizational-only components that don't serve a specific agent function.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Spec-Driven Development
+All development follows the active specification provided separately; Strict separation between phases must be maintained; Never implement features outside the specified phase; Use `/sp.specify` as the single source of truth for scope.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Test-First (NON-NEGOTIABLE)
+TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced; All agent behaviors must be covered by tests before implementation.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. AI Safety and Ethics
+All AI components must include safety checks and ethical considerations; Bias detection and mitigation required for all ML models; Privacy-first design: no PII stored without explicit consent and encryption; Transparency in AI decision-making processes.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Observability and Debuggability
+Structured logging required for all agent interactions; Clear audit trails for AI decision paths; Performance metrics and error tracking for all agent operations; Text-based protocols for easy debugging and integration.
 
-### [PRINCIPLE_6_NAME]
+### VI. Phase-Governed Implementation
 
+All work follows the defined project phases with strict boundaries:
+- Phase I: In-Memory Python Console App
+- Phase II: Full-Stack Web Application
+- Phase III: AI-Powered Todo Chatbot
+- Phase IV: Local Kubernetes Deployment
+- Phase V: Advanced Cloud Deployment
 
-[PRINCIPLE__DESCRIPTION]
+## AI Ethics and Security Requirements
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Technology stack requirements: Python, TypeScript, modern AI frameworks; Compliance with data protection standards; Secure deployment policies with proper authentication; AI model security including adversarial attack protection.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Development Workflow and Quality Gates
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Code review requirements: All changes require peer review; Testing gates: All tests must pass before merge; Deployment approval process follows phase boundaries; All AI components require safety validation before integration.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Constitution supersedes all other practices; Amendments require documentation and approval; All development must follow the active specification; Strict phase boundaries enforced to prevent scope leakage.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All PRs/reviews must verify compliance with active specification; Complexity must be justified within current phase scope; Use CLAUDE.md for runtime development guidance and MCP tooling requirements.
+
+**Version**: 1.1.0 | **Ratified**: 2026-01-02 | **Last Amended**: 2026-01-02
